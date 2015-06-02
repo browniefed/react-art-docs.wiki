@@ -6,7 +6,7 @@ Depending on the [Mode](https://github.com/browniefed/react-art-docs/wiki/Modes)
 
 If let unchanged `react-art` will render in `fast` mode. Fast mode determines the fastest way to render itself in the current browser. This is typically `canvas`.
 
-If changed to `dom` then `react-art` will render Surface as an `svg` element.
+If changed to `dom` mode then `react-art` will render Surface as an `svg` element.
 
 
 ### IE8
