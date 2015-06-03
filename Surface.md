@@ -10,4 +10,4 @@ If changed to `dom` mode then `react-art` will render Surface as an `svg` elemen
 
 
 ### IE8
-In IE8 everything will render as VML regardless of the mode that you set `react-art` to.
+In IE8 everything will render as VML regardless of the mode that you set `react-art` to. That creates a `vml` tag as the wrapping surface element.
